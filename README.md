@@ -1,70 +1,83 @@
-# Getting Started with Create React App
+# 🧮 Aesthetix Calculator
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[![React](https://img.shields.io/badge/React-19.2.4-61DAFB?logo=react&logoColor=black)](https://reactjs.org/)
+[![Status](https://img.shields.io/badge/Status-Development-green)](#)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-## Available Scripts
+A premium, high-performance calculator built with **React** and **Modern CSS**. Designed with a focus on clean typography, smooth transitions, and a sophisticated dark-mode aesthetic.
 
-In the project directory, you can run:
+![Aesthetix Calculator Hero](./assets/hero.png)
 
-### `npm start`
+## ✨ Key Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **🎯 Precision Math**: Full support for addition, subtraction, multiplication, and division.
+- **📱 Responsive Design**: Fully optimized for mobile, tablet, and desktop screens.
+- **🎨 Premium UI**: Features a sleek charcoal dark theme with vibrant blue accents.
+- **📝 Live Expression Tracking**: Real-time display of your current calculation sequence.
+- **⌨️ Interactive Feedback**: Hover effects and micro-animations for a tactile feel.
+- **🚀 Built with Vite/CRA**: Fast development and optimized production builds.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Project Structure
 
-### `npm test`
+```text
+calculator/
+├── assets/           # UI design and graphics
+├── public/           # Static assets
+└── src/
+    ├── App.js        # Core calculator logic
+    ├── App.css       # Premium design system
+    └── index.js      # Entry point
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Getting Started
 
-### `npm run build`
+### Prerequisites
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- [Node.js](https://nodejs.org/) (v14 or higher)
+- npm or yarn
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Installation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/calculator.git
+   ```
 
-### `npm run eject`
+2. **Navigate to the project directory**
+   ```bash
+   cd calculator
+   ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+3. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Usage
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+To start the development server:
+```bash
+npm start
+```
+The app will be available at `http://localhost:3000`.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🎨 Design Philosophy
 
-## Learn More
+Aesthetix Calculator follows the **Glassmorphism** and **Neumorphism** principles subtly, focusing on:
+- **Depth**: Box shadows and borders create a sense of layering.
+- **Typography**: Utilizing `Iosevka Charon Mono` for a distinct, technical look.
+- **Color Palette**: 
+  - `Background`: #202020 (Deep Charcoal)
+  - `Accent`: #2d88c8 (Vibrant Blue)
+  - `Display`: #EFEFEF (Soft White)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🤝 Contributing
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-### Code Splitting
+## 📄 License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+This project is open-source and available under the [MIT License](LICENSE).
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+*Created with ❤️ by the Aesthetix team.*
